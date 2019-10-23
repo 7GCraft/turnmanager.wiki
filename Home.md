@@ -10,13 +10,13 @@ Commands:
 * /tm cycle add <username> [order]
 * /tm cycle remove <username>
 * /tm cycle swap <username1> <username2>
-* /tm cycle announce
-* /tm cycle reinstate
 
 ## Turn changes
 When a turn has ended, an automated broadcast is sent out to all players announcing that the current turn has ended and whose turn it is now (if the cycle has not ended). If the cycle has ended, a break is announced.
 Commands:
 * /tm turn next
+* /tm turn announce
+* /tm turn reinstate
 * /tm turn reset (resets the timer?)
 
 ## Courtesy reminder timer
