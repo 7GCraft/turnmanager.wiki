@@ -17,7 +17,6 @@ Commands:
 * /tm turn next
 * /tm turn announce
 * /tm turn reinstate
-* /tm turn reset (resets the timer?)
 
 ## Courtesy reminder timer
 Provide the turn master with how much time has passed since the turn has started. This functionality is automatic. We have to determine how many minutes to keep track of and who to broadcast this to.
