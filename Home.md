@@ -38,3 +38,7 @@ Commands:
 
 ## Dates
 Keeping track of dates.
+* World and Personal Dates - time is sometimes not in sync due to gameplay constraints. Example: battles take time to get calculated, and so players locked in a siege may experience slower time than other players in the world. They need to have their own personal dates.
+* Setting World Date - set world date to specific date
+* Advance or Turn Back Date by a specified number of days or months or years - like go 10 days into the future, or 2 months back
+* Automatic Date Movement - move date automatically ON TOGGLE e.g. toggling date movement means date moves according to Minecraft time, but when off date doesn't move automatically
