@@ -42,3 +42,5 @@ Keeping track of dates.
 * Setting World Date - set world date to specific date
 * Advance or Turn Back Date by a specified number of days or months or years - like go 10 days into the future, or 2 months back
 * Automatic Date Movement - move date automatically ON TOGGLE e.g. toggling date movement means date moves according to Minecraft time, but when off date doesn't move automatically
+* Announcing date
+* Allow players to check current date
