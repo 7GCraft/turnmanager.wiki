@@ -31,19 +31,19 @@ During a turn, the turn master can disallow specific players from watching (tele
 Commands:
 * /tm shield
 * /tm shield on - turns on the current player's shield
-* /tm shield on <username> - turns on a specific player's shield
+* /tm shield on (username) - turns on a specific player's shield
 * /tm shield off - turns off the current player's shield
-* /tm shield off <username> - turns off a specific player's shield
+* /tm shield off (username) - turns off a specific player's shield
 * /tm shield all - adds all (online?) players to the current player's shield
-* /tm shield all <username> - adds all (online?) players to the layer's shield
-* /tm shield add <username> - adds a specific player to the shield
-* /tm shield add <username1> <username2> - adds a specific player to a player's shield
-* /tm shield remove <username> - removes a specific player from the current player's shield
-* /tm shield remove <username1> <username2> - removes a specific player from a player's shield
+* /tm shield all (username) - adds all (online?) players to the layer's shield
+* /tm shield add (username) - adds a specific player to the shield
+* /tm shield add (username1) (username2) - adds a specific player to a player's shield
+* /tm shield remove (username) - removes a specific player from the current player's shield
+* /tm shield remove (username1) (username2) - removes a specific player from a player's shield
 * /tm shield clear - clears the current player's shield
-* /tm shield clear <username> - clears a specific player's shield
+* /tm shield clear (username) - clears a specific player's shield
 * /tm shield list - lists all players in the current player's shield
-* /tm shield list <username> - lists all players in a specific player's shield
+* /tm shield list (username) - lists all players in a specific player's shield
 
 ## Dates
 Keeping track of dates.
