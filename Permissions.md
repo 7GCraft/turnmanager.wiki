@@ -21,4 +21,4 @@ Command | Permission
 Command | Permission
 ------- | ----------
 /tm shield | tm.shield
-/tm shield on | * tm.shield.on * tm.shield.toggle
+/tm shield on | <ul><li>tm.shield.on</li><li>tm.shield.toggle</li></ul>
