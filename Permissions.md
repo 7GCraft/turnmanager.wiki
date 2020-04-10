@@ -22,3 +22,9 @@ Command | Permission
 ------- | ----------
 /tm shield | tm.shield
 /tm shield on | <ul><li>tm.shield.on</li><li>tm.shield.toggle</li></ul>
+/tm shield off | <ul><li>tm.shield.off</li><li>tm.shield.toggle</li></ul>
+/tm shield all | tm.shield.all
+/tm shield add | tm.shield.add
+/tm shield remove | tm.shield.remove
+/tm shield clear | tm.shield.clear
+/tm shield list | tm.shield.list
