@@ -16,3 +16,9 @@ Command | Permission
 /tm turn | tm.turn
 /tm turn next | tm.turn.next
 /tm turn announce | tm.turn.announce
+
+## Shield
+Command | Permission
+------- | ----------
+/tm shield | tm.shield
+/tm shield on | * tm.shield.on * tm.shield.toggle
