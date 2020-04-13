@@ -53,3 +53,6 @@ Keeping track of dates.
 * Automatic Date Movement - move date automatically ON TOGGLE e.g. toggling date movement means date moves according to Minecraft time, but when off date doesn't move automatically
 * Announcing date
 * Allow players to check current date
+
+Date Scenarios (not romantic):
+* During the War of the Three Queens, four players fought in the same war: Technolord, DeathWishBE, ExtremeGenerate, and gilli647368298d. Due to the nature of the war, accurate timing was of the essence (i.e. how long it would take to travel from point A to B, how long would the enemy hold out in a siege, etc.). As such, every single day counted for each participant in the war. Each day could be used for planning or executing some plan. However, this led to slow progress. Since it was a war, none wanted to lose time and as such everyone played on an almost daily date basis (i.e. first 1 February, second turn 2 February). Meanwhile, the rest of the players who were not involved in the war were playing at a normal rate (that is one turn per approximately four in-game days). As such, by the late stages of the war, the average war participating player was one to two months behind (e.g. 4 February) from a non-war participating player (e.g. 6 April).
