@@ -69,14 +69,14 @@ Date Scenarios (not romantic):
 * The GM wants to increment the date of Thunderkegs, whose date is synced with the world date. When he types "/tm date add Thunderkegs 1", he receives an error message: "Thunderkegs' date is synced with the world date. To edit their date, unsync them first using /tm date unsync Thunderkegs".
 
 Commands:
-* /tm date add <NUMBER> - moves the world date forward by specified NUMBER of days
-* /tm date add <PLAYER> <NUMBER> - moves the unsynced player's date forward by specified NUMBER of days
-* /tm date set <DATE> - sets the world date to the specified DATE (TODO: DECIDE DATE FORMAT!)
-* /tm date set <PLAYER> <dATE> - sets the unsynced player's date to the specified DATE
-* /tm date sync <PLAYER> - syncs the specified PLAYER's date
-* /tm date unsync <PLAYER> - unsyncs the specified PLAYER's date
+* /tm date add NUMBER - moves the world date forward by specified NUMBER of days
+* /tm date add PLAYER NUMBER - moves the unsynced player's date forward by specified NUMBER of days
+* /tm date set DATE - sets the world date to the specified DATE (TODO: DECIDE DATE FORMAT!)
+* /tm date set PLAYER DATE - sets the unsynced player's date to the specified DATE
+* /tm date sync PLAYER - syncs the specified PLAYER's date
+* /tm date unsync PLAYER - unsyncs the specified PLAYER's date
 * /tm date today - displays the current world date if the caller's date is synced, displays the caller's date if unsynced
 * /tm date today world - displays the current world date
-* /tm date today <PLAYER> - displays the current date for the specified PLAYER
+* /tm date today PLAYER - displays the current date for the specified PLAYER
 * /tm date auto on - turns on auto world date movement. At the start of a turn, the date is moved forward by exactly 1 day
 * /tm date auto off - turns off auto world date movement
