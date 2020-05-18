@@ -7,7 +7,7 @@ A cycle is defined as a specific sequence of player turns. A cycle is separated 
 (i.e. first turn player in the cycle) and by breaks (between each cycle there is a break).
 Commands:
 * /tm cycle list
-* /tm cycle add '<username>' [order]
+* /tm cycle add \<username> [order]
 * /tm cycle remove '<username>'
 * /tm cycle swap '<username1> <username2>'
 
