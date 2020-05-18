@@ -8,8 +8,8 @@ A cycle is defined as a specific sequence of player turns. A cycle is separated 
 Commands:
 * /tm cycle list
 * /tm cycle add \<username> [order]
-* /tm cycle remove '<username>'
-* /tm cycle swap '<username1> <username2>'
+* /tm cycle remove \<username>
+* /tm cycle swap \<username1> \<username2>
 
 ## Turn changes
 When a turn has ended, an automated broadcast is sent out to all players announcing that the current turn has ended and whose turn it is now (if the cycle has not ended). If the cycle has ended, a break is announced.
