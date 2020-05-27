@@ -5,11 +5,11 @@ A list of the features currently planned for Turn Manager.
 ## Cycle management
 A cycle is defined as a specific sequence of player turns. A cycle is separated from each other by its starting point 
 (i.e. first turn player in the cycle) and by breaks (between each cycle there is a break).
-Command | Explanation
+Command | Description
 ------- | ----------
 /tm cycle | Lists all commands under /tm cycle.
 /tm cycle list | Shows the current cycle turn queue.
-/tm cycle add <username> [order] | Adds a player to the turn queue. Optional: choose where to put the player in the turn queue with [order].
+/tm cycle add <username> [order] | Adds a player to the turn queue. Optionally, you can choose where to put the player in the turn queue with [order].
 /tm cycle remove <username> | Removes a player from the turn queue.
 /tm cycle swap <username1> <username2> | Swaps the position of two players in the queue.
 
@@ -18,6 +18,14 @@ When a turn has ended, an automated broadcast is sent out to all players announc
 Commands:
 * /tm turn next
 * /tm turn announce
+Command | Description
+------- | ----------
+/tm turn | Lists all commands under /tm turn.
+/tm turn next | Starts the next turn.
+/tm turn announce | Announces whose turn it is and the current cycle turn queue.
+/tm turn accept | Accept your turn.
+/tm turn reject | Reject your turn.
+/tm turn override | Rejects the current turn for the current turn player.
 
 ## Courtesy reminder timer
 Provide the turn master with how much time has passed since the turn has started. This functionality is automatic. We have to determine how many minutes to keep track of and who to broadcast this to.
