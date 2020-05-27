@@ -20,6 +20,15 @@ Command | Permission
 /tm turn reject | tm.turn.reject
 /tm turn override | tm.turn.override
 
+## Timer
+Command | Permission
+------- | ----------
+/tm timer | tm.timer
+/tm timer start | tm.timer.start
+/tm timer stop | tm.timer.stop
+/tm timer pause | tm.timer.pause
+/tm timer resume | tm.timer.resume
+
 ## Shield
 Command | Permission
 ------- | ----------
