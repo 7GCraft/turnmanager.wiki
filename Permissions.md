@@ -29,6 +29,11 @@ Command | Permission
 /tm timer pause | tm.timer.pause
 /tm timer resume | tm.timer.resume
 
+## Teleport
+Command | Permission
+------- | ----------
+/tm teleport | tm.teleport
+
 ## Shield
 Command | Permission
 ------- | ----------
