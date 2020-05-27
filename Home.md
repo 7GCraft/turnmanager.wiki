@@ -30,6 +30,13 @@ Provide the turn master with how much time has passed since the turn has started
 * /tm timer stop
 * /tm timer pause
 * /tm timer resume
+Command | Description
+------- | ----------
+/tm timer | Lists all commands under /tm timer.
+/tm timer start [time] | Starts the timer. You can specify the time using [time]; by default it's 15 minutes.
+/tm timer stop | Stops the timer.
+/tm timer pause | Pauses the timer.
+/tm timer resume | Resumes the timer if it's not paused.
 
 ## Teleportation
 If you are not blocked, you can teleport to the current turn's player using a command and immediately be switched into gamemode 3 (Spectator Mode).
