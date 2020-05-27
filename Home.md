@@ -55,8 +55,8 @@ Command | Description
 /tm shield remove \<username1> \<username2> | Removes player <username1> from player <username2>'s shield.
 /tm shield clear [username] | Clears the current turn player's shield. Optionally, clears player [username]'s shield.
 /tm shield list [username] | Lists all players in the current turn player's shield. Optionally, lists all players in player [username]'s shield.
-/tm shield register <username> | Creates a shield for player <username>.
-/ tm shield unregister <username> | Deletes player <username>'s shield.
+/tm shield register \<username> | Creates a shield for player <username>.
+/ tm shield unregister \<username> | Deletes player <username>'s shield.
 
 ## Dates
 Keeping track of dates.
