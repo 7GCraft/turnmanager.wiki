@@ -37,7 +37,9 @@ Command | Description
 ## Teleportation
 If you are not blocked, you can teleport to the current turn's player using a command and immediately be switched into gamemode 3 (Spectator Mode).
 Commands:
-* /tm teleport
+Command | Description
+------- | ----------
+/tm teleport | Teleports to the current player's turn and changes their gamemode to Spectator.
 
 ## Turn shields
 During a turn, the turn master can disallow specific players from watching (teleporting to and observing) the turn at the request of the player whose turn it is. We have to figure out how to cancel /tp events and how to prevent players from manually approaching.
