@@ -16,6 +16,9 @@ Command | Permission
 /tm turn | tm.turn
 /tm turn next | tm.turn.next
 /tm turn announce | tm.turn.announce
+/tm turn accept | tm.turn.accept
+/tm turn reject | tm.turn.reject
+/tm turn override | tm.turn.override
 
 ## Shield
 Command | Permission
