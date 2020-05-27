@@ -26,10 +26,6 @@ Command | Description
 
 ## Courtesy reminder timer
 Provide the turn master with how much time has passed since the turn has started. This functionality is automatic. We have to determine how many minutes to keep track of and who to broadcast this to.
-* /tm timer start [time]
-* /tm timer stop
-* /tm timer pause
-* /tm timer resume
 Command | Description
 ------- | ----------
 /tm timer | Lists all commands under /tm timer.
