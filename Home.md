@@ -5,11 +5,13 @@ A list of the features currently planned for Turn Manager.
 ## Cycle management
 A cycle is defined as a specific sequence of player turns. A cycle is separated from each other by its starting point 
 (i.e. first turn player in the cycle) and by breaks (between each cycle there is a break).
-Commands:
-* /tm cycle list
-* /tm cycle add \<username> [order]
-* /tm cycle remove \<username>
-* /tm cycle swap \<username1> \<username2>
+Command | Explanation
+------- | ----------
+/tm cycle | Lists all commands under /tm cycle.
+/tm cycle list | Shows the current cycle turn queue.
+/tm cycle add <username> [order] | Adds a player to the turn queue. Optional: choose where to put the player in the turn queue with [order].
+/tm cycle remove <username> | Removes a player from the turn queue.
+/tm cycle swap <username1> <username2> | Swaps the position of two players in the queue.
 
 ## Turn changes
 When a turn has ended, an automated broadcast is sent out to all players announcing that the current turn has ended and whose turn it is now (if the cycle has not ended). If the cycle has ended, a break is announced.
