@@ -45,3 +45,5 @@ Command | Permission
 /tm shield remove | tm.shield.remove
 /tm shield clear | tm.shield.clear
 /tm shield list | tm.shield.list
+/tm shield register | tm.shield.register
+/tm shield unregister | tm.shield.unregister
