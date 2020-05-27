@@ -54,6 +54,18 @@ Commands:
 * /tm shield remove \<username1> \<username2> - removes a specific player from a player's shield
 * /tm shield clear [username] - clears the current player's shield
 * /tm shield list [username] - lists all players in the current player's shield
+Command | Description
+------- | ----------
+/tm shield | Lists all commands under /tm shield.
+/tm shield on [username] | Enables the current turn player's shield. Optionally, enables the shield of a specified player with [username].
+/tm shield off [username] | Disables the current turn player's shield. Optionally, disables the shield of a specified player with [username].
+/tm shield add [username] | Adds all online players to the current player's shield. Optionally, adds all online players to the specified player with [username]'s shield.
+/tm shield add \<username> | Adds a player to the current turn player's shield.
+/tm shield add \<username1> \<username2> | Adds player <username1> to player <username2>'s shield.
+/tm shield remove \<username> | Removes player <username> from the current turn player's shield.
+/tm shield remove \<username1> \<username2> | Removes player <username1> from player <username2>'s shield.
+/tm shield clear [username] | Clears the current turn player's shield. Optionally, clears player [username]'s shield.
+/tm shield list [username] | Lists all players in the current turn player's shield. Optionally, lists all players in player [username]'s shield.
 
 ## Dates
 Keeping track of dates.
