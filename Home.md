@@ -15,9 +15,6 @@ Command | Description
 
 ## Turn changes
 When a turn has ended, an automated broadcast is sent out to all players announcing that the current turn has ended and whose turn it is now (if the cycle has not ended). If the cycle has ended, a break is announced.
-Commands:
-* /tm turn next
-* /tm turn announce
 Command | Description
 ------- | ----------
 /tm turn | Lists all commands under /tm turn.
