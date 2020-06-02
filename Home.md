@@ -93,3 +93,7 @@ Commands:
 * /tm date today PLAYER - displays the current date for the specified PLAYER
 * /tm date auto on - turns on auto world date movement. At the start of a turn, the date is moved forward by exactly 1 day
 * /tm date auto off - turns off auto world date movement
+
+Command | Description
+------- | ----------
+/tm date add NUMBER |
