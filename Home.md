@@ -81,8 +81,9 @@ Date Scenarios (not romantic):
 * The GM is running DeathWishBE's turn. DeathWishBE's time is not in sync with the world time. Only his personal date moves automatically when his turn begins (i.e. if the date was 14 February before his turn, it becomes 15 February on the start of his turn, but the world date remains on 14 February).
 * The GM needs to temporarily freeze automatic time movement. He would like all turns to stop moving the date automatically. He types "/tm date auto off". When he is done, he resumes it using "/tm date auto on".
 * The GM wants to increment the date of Thunderkegs, whose date is synced with the world date. When he types "/tm date add Thunderkegs 1", he receives an error message: "Thunderkegs' date is synced with the world date. To edit their date, unsync them first using /tm date unsync Thunderkegs".
+
 Command | Description
-------- | ----------
+------- | -----------
 /tm date add \<number> | Moves the world date forward by \<number> of days.
 /tm date add \<player> \<number> | Moves the unsynced \<player>'s date forward by \<number> of days.
 /tm date set \<day> \<month> \<year> | Sets the world date to the specified date.
