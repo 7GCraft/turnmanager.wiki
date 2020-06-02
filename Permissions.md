@@ -47,3 +47,22 @@ Command | Permission
 /tm shield list | tm.shield.list
 /tm shield register | tm.shield.register
 /tm shield unregister | tm.shield.unregister
+
+## Date
+Command | Permission
+------- | ----------
+/tm date | tm.date
+/tm date add ... | tm.date.add.* (permission for ALL /tm date add commands)
+/tm date add \<number> | tm.date.add.world
+/tm date add \<player> \<number> | tm.date.add.player
+/tm date set ... | tm.date.set.* (permission for ALL /tm date set commands)
+/tm date set \<day> \<month> \<year> | tm.date.set.world
+/tm date set \<player> \<day> \<month> \<year> | tm.date.set.player
+/tm date sync | tm.date.sync
+/tm date unsync | tm.date.unsync
+/tm date today ... | tm.date.today.* (permission for ALL /tm date today commands)
+/tm date today | tm.date.today.self
+/tm date today world | tm.date.today.world
+/tm date today \<player> | tm.date.today.player
+/tm date auto on | tm.date.auto.on
+/tm date auto off | tm.date.auto.off
