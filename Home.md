@@ -5,6 +5,7 @@ A list of the features currently planned for Turn Manager.
 ## Cycle management
 A cycle is defined as a specific sequence of player turns. A cycle is separated from each other by its starting point 
 (i.e. first turn player in the cycle) and by breaks (between each cycle there is a break).
+
 Command | Description
 ------- | ----------
 /tm cycle | Lists all commands under /tm cycle.
