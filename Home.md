@@ -51,7 +51,7 @@ Command | Description
 /tm shield off [username] | Disables the current turn player's shield. Optionally, disables the shield of a specified player with [username].
 /tm shield add [username] | Adds all online players to the current player's shield. Optionally, adds all online players to the specified player with [username]'s shield.
 /tm shield add \<username> | Adds a player to the current turn player's shield.
-/tm shield add \<username1> \<username2> | Adds player <username1> to player <username2>'s shield.
+/tm shield add \<username1> \<username2> | Adds player \<username1> to player \<username2>'s shield.
 /tm shield remove \<username> | Removes player <username> from the current turn player's shield.
 /tm shield remove \<username1> \<username2> | Removes player <username1> from player <username2>'s shield.
 /tm shield clear [username] | Clears the current turn player's shield. Optionally, clears player [username]'s shield.
